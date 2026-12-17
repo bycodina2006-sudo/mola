@@ -133,9 +133,13 @@ function frames(canvas, small, redraw) {
   const draw = () => {
     let i = want; while (i > 0 && !img[i].complete) i--; // si encara no ha arribat, el més proper d'abans
     const im = img[i]; if (!im.naturalWidth) return;
-    const w = canvas.width, h = canvas.height, s = Math.max(w / im.naturalWidth, h / im.naturalHeight);
-    ctx.drawImage(im, (w - im.naturalWidth * s) * .62, // al mòbil, centrat a la casa, no al mig
-       (h - im.naturalHeight * s) / 2, im.naturalWidth * s, im.naturalHeight * s);
+    const w = canvas.width, h = canvas.height, tall = h > w; // mòbil dret: vídeo a dalt i menys retallat, text a sota
+    const s = Math.max(w / im.naturalWidth, (tall ? .56 : 1) * h / im.naturalHeight);
+    if (tall) { ctx.fillStyle = '#141617'; ctx.fillRect(0, 0, w, h); }
+    ctx.drawImage(im, (w - im.naturalWidth * s) * .6,
+      tall ? h * .08 : (h - im.naturalHeight * s) / 2, im.naturalWidth * s, im.naturalHeight * s);
+    if (tall) { const b = h * .08 + im.naturalHeight * s, g = ctx.createLinearGradient(0, b - h * .14, 0, b); // sense tall dur a sota
+      g.addColorStop(0, 'rgba(20,22,23,0)'); g.addColorStop(1, '#141617'); ctx.fillStyle = g; ctx.fillRect(0, b - h * .14, w, h * .14 + 1); }
   };
   return {
     set(P) { want = Math.round(clamp((P - .5) / .48) * (N - 1)); draw(); return 0; },
