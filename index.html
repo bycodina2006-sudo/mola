@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#141617">
+<title>Mola Construccions, de solar a claus</title>
+<meta name="description" content="Prova de Studio Codina: web pel·lícula per a una constructora inventada de Girona.">
+<meta property="og:title" content="Mola Construccions, de solar a claus">
+<meta property="og:description" content="Una obra que es construeix mentre baixes.">
+<meta property="og:image" content="img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141617'/%3E%3Ccircle cx='32' cy='32' r='15' fill='none' stroke='%23ff5a1f' stroke-width='7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="obra.css?v=5">
+<script type="module" src="obra.js?v=9"></script>
+</head>
+<body>
+<a class="skip" href="#contingut">Vés al contingut</a>
+<aside class="proposal">Prova de Studio Codina. Empresa inventada; el vídeo de l'obra està fet amb IA.</aside>
+
+<header class="top">
+  <a class="brand" href="#contingut" aria-label="Mola Construccions, a dalt de tot">Mola<span>Construccions</span></a>
+  <nav aria-label="Seccions">
+    <a href="#obra">L'obra</a>
+    <a href="#que-fem">Què fem</a>
+    <a href="#obres">Obres</a>
+    <a href="#calcula">Pressupost</a>
+  </nav>
+  <a class="btn small" href="#calcula">Demana pressupost</a>
+</header>
+
+<main id="contingut">
+  <!-- 1. La pel·lícula: entres per la O i la casa es construeix mentre baixes, en un sol pla -->
+  <section class="film movie" id="inici" aria-labelledby="t-hero">
+    <div class="pin">
+      <canvas class="scene" aria-hidden="true"></canvas>
+      <div class="shade" aria-hidden="true"></div>
+      <div class="shade side" aria-hidden="true"></div>
+      <svg class="window" aria-hidden="true"><defs><mask id="cut" maskUnits="userSpaceOnUse"><rect class="m-all" fill="#fff"/><g class="m-word"><text class="m-text" text-anchor="middle" dominant-baseline="central">MOLA</text></g></mask></defs><rect class="m-cover" mask="url(#cut)"/></svg>
+      <div class="hero-copy">
+        <h1 id="t-hero">De solar a claus.</h1>
+        <p>Obra nova, rehabilitació i reformes a Girona. Una sola empresa de l'excavadora fins al dia que entres a viure.</p>
+        <a class="btn" href="#calcula">Calcula la teva obra <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <p class="hint" aria-hidden="true">Baixa per entrar a l'obra</p>
+      <div class="cota" aria-hidden="true"><i></i><b class="alt">0,0</b> m</div>
+      <div class="build-copy" id="obra">
+        <p class="planta" aria-live="off">Obra feta <b><span class="pl">0</span>%</b></p>
+        <h2 class="step-t">El solar.</h2>
+        <p class="step-p">Mirem el terreny, els permisos i el pressupost abans de moure una sola pedra.</p>
+        <ol class="steps" aria-label="Fases de l'obra">
+          <li>Solar</li><li>Fonaments</li><li>Estructura</li><li>Façana</li><li>Claus</li>
+        </ol>
+      </div>
+      <svg class="plan" viewBox="0 0 40 400" preserveAspectRatio="none" aria-hidden="true"><path class="plan-l" d="M20 395V5"/><path d="M8 395h24M8 5h24"/></svg>
+    </div>
+  </section>
+
+  <!-- 3. Què fem: el titular es construeix filada a filada -->
+  <section class="what" id="que-fem" aria-labelledby="t-what">
+    <h2 id="t-what" class="bricks" data-text="Què fem.">Què fem.</h2>
+    <div class="road">
+      <div class="pin">
+        <div class="track">
+          <article class="svc"><img src="img/esquelet.webp" alt="Estructura d'un edifici a mig fer, a contrallum" loading="lazy" width="1280" height="720"><div><span class="n">01</span><h3>Obra nova.</h3><p>Cases i edificis de pisos, del projecte a les claus, amb un sol responsable que et respon el telèfon.</p></div></article>
+          <article class="svc"><img src="img/estructura.webp" alt="Obrers treballant dins d'una estructura de fusta" loading="lazy" width="1280" height="720"><div><span class="n">02</span><h3>Rehabilitació.</h3><p>Façanes, cobertes i estructures antigues del Barri Vell, amb els permisos que demana cada edifici.</p></div></article>
+          <article class="svc"><img src="img/maons.webp" alt="Maons apilats a punt per fer una paret" loading="lazy" width="1280" height="720"><div><span class="n">03</span><h3>Reformes.</h3><p>Cuines, banys i pisos sencers. Et diem el preu tancat i els dies que hi serem abans de començar.</p></div></article>
+          <article class="svc"><img src="img/camio.webp" alt="Camió de bolquet ple de pedres en una obra" loading="lazy" width="1280" height="720"><div><span class="n">04</span><h3>Moviment de terres.</h3><p>Excavacions, rebaixos i enderrocs, amb la maquinària i els camions propis.</p></div></article>
+        </div>
+        <div class="km" aria-hidden="true"><i class="km-bar"></i><span><b class="km-n">0</b> de 4</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Obres: tires inclinades que cauen com un col·lage -->
+  <section class="works" id="obres" aria-labelledby="t-works">
+    <div class="works-head">
+      <h2 id="t-works">Obres.</h2>
+      <p>Aquí van les fotos reals de cada obra del client. En aquesta prova són imatges d'exemple.</p>
+    </div>
+    <div class="strips">
+      <figure><img src="img/ciutat.webp" alt="Grues sobre edificis en construcció" loading="lazy"></figure>
+      <figure><img src="img/sol.webp" alt="Grua torre a contrallum amb el sol" loading="lazy"></figure>
+      <figure><img src="img/solar.webp" alt="Solar en obres vist des de dalt" loading="lazy"></figure>
+      <figure><img src="img/grua.webp" alt="Ploma d'una grua contra el cel" loading="lazy"></figure>
+      <figure><img src="img/maons.webp" alt="Maons a punt per col·locar" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <!-- 6. Pressupost: quatre respostes i el missatge s'escriu sol -->
+  <section class="calc" id="calcula" aria-labelledby="t-calc">
+    <div class="calc-copy">
+      <h2 id="t-calc">Explica'ns l'obra.</h2>
+      <p>Tria què vols fer i et preparem el missatge. Te'l responem amb una visita i un preu tancat.</p>
+    </div>
+    <form class="calc-form" aria-describedby="msg-t">
+      <fieldset><legend>Què vols fer?</legend><div class="chips" data-k="tipus">
+        <button type="button" aria-pressed="true" data-v="una reforma de cuina">Cuina</button>
+        <button type="button" aria-pressed="false" data-v="una reforma de bany">Bany</button>
+        <button type="button" aria-pressed="false" data-v="reformar un pis sencer">Pis sencer</button>
+        <button type="button" aria-pressed="false" data-v="fer una casa nova">Casa nova</button>
+        <button type="button" aria-pressed="false" data-v="rehabilitar una façana">Façana</button>
+      </div></fieldset>
+      <fieldset><legend>Quants metres?</legend>
+        <div class="m2"><input type="range" id="m2" min="5" max="300" step="5" value="12" aria-label="Metres quadrats"><output for="m2"><b class="m2-n">12</b> m²</output></div>
+      </fieldset>
+      <fieldset><legend>Quan voldries començar?</legend><div class="chips" data-k="quan">
+        <button type="button" aria-pressed="true" data-v="tan aviat com es pugui">Aviat</button>
+        <button type="button" aria-pressed="false" data-v="d'aquí a uns tres mesos">En 3 mesos</button>
+        <button type="button" aria-pressed="false" data-v="sense pressa">Sense pressa</button>
+      </div></fieldset>
+      <div class="msg"><p class="msg-l" id="msg-t">El teu missatge</p><p class="msg-txt"></p></div>
+      <a class="btn wa" href="#" target="_blank" rel="noopener">Envia-ho per WhatsApp <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </form>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="foot-big">Mola<span>Construccions</span></p>
+  <p>Empresa inventada per a una prova de Studio Codina. Vídeo de l'obra fet amb IA (Kling i Dreamina), a partir d'una escena 3D feta a mida; fotos d'exemple de Mixkit (llicència lliure). Sense galetes.</p>
+</footer>
+</body>
+</html>
